@@ -1,0 +1,51 @@
+                                           
+										   Session - 5
+										   
+		Mule 4 Message Structure 
+		Mule Event : Set of instruction transmitting from 1 connector to another (Top Hierarchy)
+		Mule Event = Mule Message (Payload + Attributes) + Variables + Error Information (Certification)
+		Mule Message = Payload + Attributes (Certification)
+		
+		Simple Terms :
+		A Mule 4 is like an envelope that contains letter (payload), some information on the outside (attributes), sticky notes (variables) you can
+		attach, and a place to write down any problems that might occur (error information). All of these components work together to to help you
+		process and manage data in Mule 4 application.
+		
+		Mule Event & Message Structure :
+		
+		Payload : It's the actual message content. Payload can be over ridden.
+		
+		Attributes : Thses provides metadata information such ad queryParams, uriParams, file size etc. These are immutable(Cannot be changed).
+		
+		Variables : Thses are which you can store some kind of data or information and can be used accross the application as long as you connect the
+		            flows with flow-ref.
+					
+		Error Information : In case any error occurs in the application, an error object is produced which contains all the information related to 
+		                    error.
+							
+		Anypoint Studio : Structure like project explorer , canvas , mule pallate
+		
+		Flow, Sub-Flow, Private-Flow
+		
+		Flow : A flow have "Source", "Process" and "Error Handling" part
+		
+		Private-Flow : Private-Flow has also "Source", "Process" and "Error Handling" part. Its called a private flow when we don't keep anything in 
+		               the Source part
+					   
+	    Sub-Flow : A Sub-Flow do not have "Source" and "Error Handling" part. It has only "Process" part. Error Handling for Sub-Flow are handled by
+		           calling flow / private flow.
+				   
+		Connectors :
+		
+		1) Http Listener : Listen to the request which clients/user sends. Accept all kinds of Methods if nothing is speecified.
+		                   Mandatory config details required : host, port,path
+						   
+		2) Set Payload : The Set Payload component lets you update the payload of the message. The Payload can be literal string or Datawave expression.
+		                 Mandatory Config Details required: value ex: #["Hello World"] or #[payload] or #[attributes.queryParams.name]
+						 Default : #[payload]  (Generating some text file) and Transform message : Show response on browser directly
+						 
+	    URL : http://apex-hours-sunil.us-e2.cloudhub.io/test  - 1st deployed application on Runtime manager in Sandbox using jar file.
+		      "Hello World! THis is Sunil Khorwaal From Transform Message Connector"   
+			  Add inside http listener port config : ${http.port}
+						 
+						 

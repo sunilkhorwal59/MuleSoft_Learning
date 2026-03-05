@@ -1,0 +1,60 @@
+                                      Mulesoft Season - 1
+									  
+		Web-Service : A Web-Service is a way for 2 machines to communicate with each other over a network.
+		              Any software, application, or a cloud technology that uses a standardized web protocols(HTTP & HTTPS) to connect over network.
+					  It can be Restful or SOAP. Ex- www.bbc.com
+					  EX: www.bbc.com/reels  www.bbc.com : domain , reels : resources
+					  SOAP : It is used for XML for message formatting & SOAP is more rigid and primarily uses XML (Request & Response are in XML)
+					  Restful : It is an architectural style that uses HTTP methods to interact with resources. REST is typically more flexible and 
+					            lightweight, using formats like JSON in addition to XML (Request & Response are in any format)
+					  
+		API : API's allows to communicate/exchange data between 2 system.
+		Client -><- Server
+		MakeMyTrip : Giving results from the multiple airways like AirAsia, IndiGo. Its connected with multiple system and response to client/user.
+		
+		Web-Service Vs API :
+		Every Web-Service is API - but not every API is a Web-Service.
+		
+		MuleSoft: API Management platform (Design,Develop,Deploy,Manage,Secure,Reuse's API) -->> anypoint.mulesoft.com
+		
+		
+		                                   API Automation Framework Rest-Assured
+		
+		API : http://64.227.160.186:8080/swagger-ui/index.html
+		Notes : https://tech-with-jatin.notion.site/E2E-Automation-Framework-Creation-1526d427c22780328b8fff211ee050b7
+		
+		https://swift.techwithjatin.com/dashboard 
+		Login : uday1234
+		pass : uday12345
+		
+		Authentication :
+		
+		api/auth : Common for authentication service
+		Endpoints : forgot-password , login, reset-password, signup
+		Create MVN project in Eclipse -> DemoAPIAutomationRestAssuredFramework
+		pom.xml -> Add dependancy testng & restAssured 
+		mvn test -> src/test/java -> compile -> execute
+		
+		Rest-Assured --> Class --> Static in nature --> Utility class --> which can be used anywhere without creating any object
+		given() method --> Returns you RequestSpecification
+		RequestSpecification : Allows you to specify how the request will look like.
+		
+		static --> Improve Readability  --> No need to write Rest-Assured
+		Goals to optimize the code
+		
+		constant --> Written in UpperCase --> Constant is mark with Final Keyword
+		If something become final variable then needs to be --> Static 
+		
+		Auto-Generated code --> CTRL + SPACE
+		
+		Constructor --> To initialize the instance variable 
+		requestSpecification --> Instance variable , we cannot create object of it 
+		
+		BaseService --> Wrapper of Rest-Assured
+		
+		Converting Java object to JSON --> Serialization > Jackson library
+		
+		Create POJO object --> loginRequest Pass as parameters
+		
+		Deserialization : Response to input --> LoginAPITest4
+		

@@ -1,0 +1,13 @@
+                                   
+								   Season - 4
+								   
+		When & How to use resourceTypes : Reusability & Redudundancy
+		resourceTypes: It refres to a way to define reusable templates or blueprints for different types of resources in your API.
+		               Think of them like set of instructions that you can used to create consistent and standardized resource defination.          
+		               The resourceTypes uses some user-defined parameteres surrounded by double angle brackets (<<and>>).
+		<<resourcePath>> - represents the entire URI (not URL).
+		<<resourcePathName>> - represents the part of URI.
+		
+		traits : Its a kind of resourceTypes (is Keyword)
+		resourceTypes are used for resources and traits are used for methods.
+		traits are defined to use whenever there is a common functionality needs to be implemented across more than one method at-least. 

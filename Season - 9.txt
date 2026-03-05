@@ -1,0 +1,103 @@
+                                        
+									Session : 9 (Dataweave-2)
+									
+		Map & MapObject :
+		
+		map operator is used for Arrays.
+		mapObject is used for Objects.
+		You cannot use mapObject for Arrays.
+		You cannot use map operator for objects.
+		
+		$ : Gives the value of the perticular field/key.
+		$$ : Gives the index of the field.
+		
+		map operator used for Array : Dataweave playground
+		%dw 2.0
+         output application/json
+         ---
+        payload map {
+        "name" : $.firstname ++ " " ++ $.lastname,
+        "branch" : $.branch,
+        "rollNumber" : $.firstname ++ "-" ++ $.lastname ++ "-" ++ $.id
+                   }
+				   
+				   OR                item was used instead of dollar ($) in below
+				   
+	payload map ((item, index) -> {
+    "name" : item.firstname ++ " " ++ item.lastname,
+    "branch" : item.branch,
+    "rollNumber" : item.firstname ++ "-" ++ item.lastname ++ "-" ++ item.id
+                                  })
+				   
+				   Input in Body in Postman :
+				   [
+    {
+        "firstname": "sunil",
+        "lastname": "khorwal",
+        "id": 1,
+        "branch": "IT",
+        "country": "India"
+    },
+    {
+        "firstname": "Mulesoft",
+        "lastname": "Tech",
+        "id": 2,
+        "branch": "Computer Science",
+        "country": "US"
+    },
+    {
+        "firstname": "apex",
+        "lastname": "hours",
+        "id": 3,
+        "branch": "Mechanical",
+        "country": "UK"
+    }
+]
+
+                  Response in postman :
+ [
+    {
+        "name": "sunil khorwal",
+        "branch": "IT",
+        "rollNumber": "sunil-khorwal-1"
+    },
+    {
+        "name": "Mulesoft Tech",
+        "branch": "Computer Science",
+        "rollNumber": "Mulesoft-Tech-2"
+    },
+    {
+        "name": "apex hours",
+        "branch": "Mechanical",
+        "rollNumber": "apex-hours-3"
+    }
+]
+
+
+    MapObjects :
+	
+	Payload : 
+    {
+        "firstname": "sunil",
+        "id": 1,
+        "branch": ["A","B","C"],
+        "country": "India"
+    }
+	
+	Script : 
+	%dw 2.0
+output application/json
+---
+(payload mapObject ((a,b,c)->{
+    keys : b
+})).*keys
+
+
+    output : 
+	[
+  "firstname",
+  "id",
+  "branch",
+  "country"
+   ]
+				  

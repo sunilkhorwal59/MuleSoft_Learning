@@ -1,0 +1,27 @@
+                                               
+											   Session : 6 & 7
+											   
+		Flow refrence : Used to call sub-flow/private-flow.
+		                Mandatory config details : FLow name to be called. All names are present in drop-down list.
+						Default : empty but it fails to deploy if you don't give any flow name from the drop down.
+						
+		Debug Application in Anypoint Studio : From 1 Flow to nxt flow
+		
+		Attributes
+		
+		Variables : Mule 4 has only 1 kind of variable called "Variable".
+		            They are used to preserve information which you think might be useful at any point of flow.
+					Accessed as #[vars.id]
+					Vars are carried as long as the flow is connected. If you think that you no longer need the variable, you can use "remove variable"
+					to remove it.
+					
+		Set payload
+					
+		Note : At debug mode, debug connector value cannot shown
+		
+		Logger : Mandatory Config Details - Nothing is mandatory here. You can set anything in "message" field.
+		
+		Scope of Variables, payload and Attributes : Debugging results
+		
+		If external system are connected then over-ridden the new values (2 flow) request connecter
+		

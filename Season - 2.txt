@@ -1,0 +1,19 @@
+                                           Season - 2
+										   
+		API Led Connectivity : API-Led Connectivity is an architectural approach that's closely associated with MuleSoft.
+		
+		3 Layers strat from "Bottom-up" approach : System layers, Process layers then experience layers
+		
+		1) System API's : Contains raw data or Sensitive information and never be exposed to public use.
+		Ex: API's which connect to Daatabases, Salesforce, SAP System & Hadoop System
+		
+		2) Process API's : Process API's are built to compose or combine 2 or more System API's.
+		                Usually do any kind of transformation or to implement any kind of business logics or shape data out of system API's.
+						It may perform aggregation/splitting/routing the data.
+						It must br Private and should not be exposed to public for use.
+		Ex: Aggregating customer data (Salesforce) & Product data (Oracle) that comes from 2 system APIs where Actual data is originated, to 
+		    provide Order Status.
+			
+		3) Experience API's : These are the API's which are kind of a wrapper either to Process API's (if present) or to System API, so that 
+		                      Client/Consumers can use it.
+							  Cilent/Consumers will not have exposure or contact with direct Raw Data.

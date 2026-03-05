@@ -1,0 +1,25 @@
+                              
+							  Season - 3
+							  
+		API Specifications : An API specification provides an understanding of how an API behaves. 
+		                    Kind of request accepts, response returns , mandatory fields/Data Types/Security
+							
+		Design Center : API Designer helps us to create API Specifications in RESTful API Modeling Language (RAML)
+		After creating Specifications,it can be published to API Exchange so that it is available to your organization.
+		
+		Resource : It is the unique name we to identify a resource
+		Method : GET,POST,PUT,DELETE,PATCH etc
+		Request : like Body,queyparams,uriparams,headers
+		Response : like response Body and respose type
+		Http Status : 200,201,400,404,500 etc 
+		
+		Note  : No two resources can have same name & method!
+		
+		New User : AnyPoint Platfrom
+		
+		Username : sunil_khorwal-1
+		Password : Rahul@086560
+		
+		API name : bank-sys-api
+		
+		Design API using RAML part 1

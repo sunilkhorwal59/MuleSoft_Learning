@@ -1,0 +1,65 @@
+                                  
+								Session - 8 (DataWeavave-1)
+								
+		Configuration Properties : Property values are used for best practices to extract some values from property files using corresponding key to
+		                           avoid Hardcoding values.
+								   We can extract property values from property file by 2 ways, either by ${} or p('').
+								   ${} can be used anywhere at any place, either in configuration or in dataweave etc.
+								   p('') can only be used in DataWaeve expression Language scope. i.e. within #[].
+					    Remember : Either of the cases, we have to restart the application if there are any changes made in property file to get the new
+						           values reflected.
+								   
+							 ${} : It would not deploy application and giving error , if values are not present in Properties file.
+							 p('') : It would deploy application without error , while hitting the API giving the null results
+							 {
+                               "Value using p": null
+                             }=[
+							 
+		DataWaeve - the power of Preview Feature 
+		DataWaeve Playground for syntax https://dataweave.mulesoft.com/learn/dataweave
+		
+		Understanding Objects and Array :
+		
+		How to identify and Array and Objects ?
+		Objects : An objects is always enclosed with {} and contains key-value pair.
+		Ex : {"name" : "sunil"} - Correct objects 
+		     {"name" : "sunil", "id" : "2"} - Correct Objects
+			 {"sunil"} - wrong
+			 {"name" : "Sunil" , "2"} - wrong 
+			 
+		Array : An array is always enclosed with [] and contains only values.
+		Ex: ["sunil", "2", "Mulesoft"] - valid Array
+		    {"name" : ["sunil", "mulesoft"]} - invalid array , its objects
+			{"name" : "sunil"} - invalid array , its objects 
+			
+		Array : 	[
+              "name",
+              "sunil",
+               90,
+              "abc",
+             {
+              "company": "Object"
+             }
+                   ]
+			
+			Validate JSON objects & Array in JSON lint website
+			
+			Transforming one data type to other data type : 
+			In Mule 4 we use DataWaeve to achieve this.
+			Ex : JSON to XML & XML to JSON & JSON to CSV and many more
+			Using we can convert : https://dataweave.mulesoft.com/learn/dataweave
+			
+	JSON  -	{
+    "name": "sunil Khorwal",
+    "city" : "Mumbai",
+    "Country" : "India"
+            }
+			
+			Script to convert from JSON to XML
+			
+			 <?xml version='1.0' encoding='UTF-8'?>
+<details>
+  <name>sunil Khorwal</name>
+  <city>Mumbai</city>
+  <Country>India</Country>
+</details>
